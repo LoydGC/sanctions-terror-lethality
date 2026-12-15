@@ -1,4 +1,6 @@
-# Economic Sanctions and Terror Lethality
+# Economic Sanctions and Terror Lethality (2022)
+
+> **Undergraduate research paper from March 2022**, written during my sophomore year and posted here as an archive.
 
 Do more intense economic sanctions change how deadly terrorism is? Most work on the question counts attacks, which treats every attack as equal. This paper uses casualties (killed plus wounded) instead.
 
