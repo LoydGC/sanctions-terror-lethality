@@ -1,0 +1,10 @@
+data/
+*.dta
+*.xls
+*.xlsx
+*.csv
+.env
+.Rhistory
+.RData
+.Rproj.user/
+.claude/
