@@ -45,4 +45,4 @@ Place raw files in `data/raw/`. The crosswalk from ITERATE country codes to coun
 
 ## Notes
 
-This is undergraduate work from Applied Research I and II, with thanks to Dr. Mike Denly. It is posted largely as written, with the code reorganized for readability and the figure regenerated. One known bug is left in place so the results match the paper: Palestinian territories are recoded to Israel after aggregation, which duplicates Israel in 1993, 1994 and 1997.
+This is largely reproduced from my sophomore year undergraduate research paper, as it was when written and created. Claude was used to clean up the file formatting and prepare it for posting on GitHub. Written in Applied Research I and II, with thanks to Dr. Mike Denly. One known bug is left in place so the results match the paper: Palestinian territories are recoded to Israel after aggregation, which duplicates Israel in 1993, 1994 and 1997.
